@@ -1,0 +1,329 @@
+$date
+	Wed Dec 23 10:20:20 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module id_ex_register_tb $end
+$var wire 5 ! rs2_out [4:0] $end
+$var wire 5 " rs1_out [4:0] $end
+$var wire 2 # result_src_out [1:0] $end
+$var wire 1 $ reg_write_out $end
+$var wire 32 % read_data2_out [31:0] $end
+$var wire 32 & read_data1_out [31:0] $end
+$var wire 5 ' rd_out [4:0] $end
+$var wire 32 ( pc_plus4_out [31:0] $end
+$var wire 32 ) pc_out [31:0] $end
+$var wire 1 * mem_write_out $end
+$var wire 1 + mem_read_out $end
+$var wire 1 , jump_out $end
+$var wire 32 - immediate_out [31:0] $end
+$var wire 7 . funct7_out [6:0] $end
+$var wire 3 / funct3_out [2:0] $end
+$var wire 1 0 branch_out $end
+$var wire 1 1 alu_src_out $end
+$var wire 5 2 alu_control_out [4:0] $end
+$var reg 5 3 alu_control_in [4:0] $end
+$var reg 1 4 alu_src_in $end
+$var reg 1 5 branch_in $end
+$var reg 1 6 clk $end
+$var reg 1 7 flush $end
+$var reg 3 8 funct3_in [2:0] $end
+$var reg 7 9 funct7_in [6:0] $end
+$var reg 32 : immediate_in [31:0] $end
+$var reg 1 ; jump_in $end
+$var reg 1 < mem_read_in $end
+$var reg 1 = mem_write_in $end
+$var reg 32 > pc_in [31:0] $end
+$var reg 32 ? pc_plus4_in [31:0] $end
+$var reg 5 @ rd_in [4:0] $end
+$var reg 32 A read_data1_in [31:0] $end
+$var reg 32 B read_data2_in [31:0] $end
+$var reg 1 C reg_write_in $end
+$var reg 1 D reset $end
+$var reg 2 E result_src_in [1:0] $end
+$var reg 5 F rs1_in [4:0] $end
+$var reg 5 G rs2_in [4:0] $end
+$var reg 1 H stall $end
+$var integer 32 I fail_count [31:0] $end
+$var integer 32 J pass_count [31:0] $end
+$scope module DUT $end
+$var wire 5 K alu_control_in [4:0] $end
+$var wire 1 4 alu_src_in $end
+$var wire 1 5 branch_in $end
+$var wire 1 6 clk $end
+$var wire 1 7 flush $end
+$var wire 3 L funct3_in [2:0] $end
+$var wire 7 M funct7_in [6:0] $end
+$var wire 32 N immediate_in [31:0] $end
+$var wire 1 ; jump_in $end
+$var wire 1 < mem_read_in $end
+$var wire 1 = mem_write_in $end
+$var wire 32 O pc_in [31:0] $end
+$var wire 32 P pc_plus4_in [31:0] $end
+$var wire 5 Q rd_in [4:0] $end
+$var wire 32 R read_data1_in [31:0] $end
+$var wire 32 S read_data2_in [31:0] $end
+$var wire 1 C reg_write_in $end
+$var wire 1 D reset $end
+$var wire 2 T result_src_in [1:0] $end
+$var wire 5 U rs1_in [4:0] $end
+$var wire 5 V rs2_in [4:0] $end
+$var wire 1 H stall $end
+$var reg 5 W alu_control_out [4:0] $end
+$var reg 1 1 alu_src_out $end
+$var reg 1 0 branch_out $end
+$var reg 3 X funct3_out [2:0] $end
+$var reg 7 Y funct7_out [6:0] $end
+$var reg 32 Z immediate_out [31:0] $end
+$var reg 1 , jump_out $end
+$var reg 1 + mem_read_out $end
+$var reg 1 * mem_write_out $end
+$var reg 32 [ pc_out [31:0] $end
+$var reg 32 \ pc_plus4_out [31:0] $end
+$var reg 5 ] rd_out [4:0] $end
+$var reg 32 ^ read_data1_out [31:0] $end
+$var reg 32 _ read_data2_out [31:0] $end
+$var reg 1 $ reg_write_out $end
+$var reg 2 ` result_src_out [1:0] $end
+$var reg 5 a rs1_out [4:0] $end
+$var reg 5 b rs2_out [4:0] $end
+$upscope $end
+$scope task check $end
+$var reg 32 c expected_data1 [31:0] $end
+$var reg 32 d expected_data2 [31:0] $end
+$var reg 32 e expected_imm [31:0] $end
+$var reg 32 f expected_pc [31:0] $end
+$var reg 5 g expected_rd [4:0] $end
+$var reg 1 h expected_reg_write $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+xh
+bx g
+bx f
+bx e
+bx d
+bx c
+bx b
+bx a
+bx `
+bx _
+bx ^
+bx ]
+bx \
+bx [
+bx Z
+bx Y
+bx X
+bx W
+b10 V
+b1 U
+b0 T
+b10100 S
+b1010 R
+b11 Q
+b1000000000100 P
+b1000000000000 O
+b101 N
+b0 M
+b0 L
+b0 K
+b0 J
+b0 I
+0H
+b10 G
+b1 F
+b0 E
+1D
+1C
+b10100 B
+b1010 A
+b11 @
+b1000000000100 ?
+b1000000000000 >
+0=
+0<
+0;
+b101 :
+b0 9
+b0 8
+07
+06
+05
+04
+b0 3
+bx 2
+x1
+x0
+bx /
+bx .
+bx -
+x,
+x+
+x*
+bx )
+bx (
+bx '
+bx &
+bx %
+x$
+bx #
+bx "
+bx !
+$end
+#5000
+b0 #
+b0 `
+0,
+00
+b0 2
+b0 W
+01
+0*
+0+
+0$
+b0 .
+b0 Y
+b0 /
+b0 X
+b0 '
+b0 ]
+b0 !
+b0 b
+b0 "
+b0 a
+b0 -
+b0 Z
+b0 %
+b0 _
+b0 &
+b0 ^
+b0 (
+b0 \
+b0 )
+b0 [
+16
+#10000
+06
+#12000
+0h
+b0 g
+b0 e
+b0 d
+b0 c
+b0 f
+#13000
+b1 J
+#15000
+16
+#20000
+0D
+06
+#25000
+1$
+b11 '
+b11 ]
+b10 !
+b10 b
+b1 "
+b1 a
+b101 -
+b101 Z
+b10100 %
+b10100 _
+b1010 &
+b1010 ^
+b1000000000100 (
+b1000000000100 \
+b1000000000000 )
+b1000000000000 [
+1h
+b11 g
+b101 e
+b10100 d
+b1010 c
+b1000000000000 f
+16
+#26000
+b10 J
+#30000
+b101 @
+b101 Q
+b10000000000000 >
+b10000000000000 O
+1H
+06
+#35000
+16
+#36000
+b11 J
+#40000
+17
+0H
+06
+#45000
+0$
+b0 '
+b0 ]
+b0 !
+b0 b
+b0 "
+b0 a
+b0 -
+b0 Z
+b0 %
+b0 _
+b0 &
+b0 ^
+b0 (
+b0 \
+b0 )
+b0 [
+0h
+b0 g
+b0 e
+b0 d
+b0 c
+b0 f
+16
+#46000
+b100 J
+#50000
+07
+06
+#55000
+1$
+b101 '
+b101 ]
+b10 !
+b10 b
+b1 "
+b1 a
+b101 -
+b101 Z
+b10100 %
+b10100 _
+b1010 &
+b1010 ^
+b1000000000100 (
+b1000000000100 \
+b10000000000000 )
+b10000000000000 [
+1h
+b101 g
+b101 e
+b10100 d
+b1010 c
+b10000000000000 f
+16
+#56000
+b101 J

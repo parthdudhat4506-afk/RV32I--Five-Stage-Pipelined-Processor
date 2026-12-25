@@ -1,0 +1,67 @@
+$date
+	Fri Dec 18 18:51:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module alu_operand_a_mux_tb $end
+$var wire 32 ! alu_operand_a [31:0] $end
+$var reg 1 " alu_a_src $end
+$var reg 32 # pc [31:0] $end
+$var reg 32 $ read_data1 [31:0] $end
+$var integer 32 % fail_count [31:0] $end
+$var integer 32 & pass_count [31:0] $end
+$scope module DUT $end
+$var wire 1 " alu_a_src $end
+$var wire 32 ' pc [31:0] $end
+$var wire 32 ( read_data1 [31:0] $end
+$var wire 32 ) alu_operand_a [31:0] $end
+$upscope $end
+$scope task check_result $end
+$var reg 32 * expected [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1010 *
+b1010 )
+b1010 (
+b1100100 '
+b0 &
+b0 %
+b1010 $
+b1100100 #
+0"
+b1010 !
+$end
+#10000
+b1100100 !
+b1100100 )
+b1100100 *
+1"
+b1 &
+#20000
+b111110100 !
+b111110100 )
+b111110100 *
+0"
+b1111101000 #
+b1111101000 '
+b111110100 $
+b111110100 (
+b10 &
+#30000
+b1111101000 !
+b1111101000 )
+b1111101000 *
+1"
+b11 &
+#40000
+b100 &

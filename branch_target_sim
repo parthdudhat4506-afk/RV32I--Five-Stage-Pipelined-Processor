@@ -1,0 +1,251 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_000001ec0ceca120 .scope module, "branch_target_generator_tb" "branch_target_generator_tb" 2 3;
+ .timescale -9 -12;
+v000001ec0cecac90_0 .net "branch_target", 31 0, L_000001ec0cee2ec0;  1 drivers
+v000001ec0cecad30_0 .var/i "fail_count", 31 0;
+v000001ec0cee2ce0_0 .var "immediate", 31 0;
+v000001ec0cee2d80_0 .var/i "pass_count", 31 0;
+v000001ec0cee2e20_0 .var "pc", 31 0;
+S_000001ec0cf0b610 .scope task, "check_target" "check_target" 2 19, 2 19 0, S_000001ec0ceca120;
+ .timescale -9 -12;
+v000001ec0cee34b0_0 .var "expected", 31 0;
+v000001ec0cecbc80_0 .var "test_name", 255 0;
+TD_branch_target_generator_tb.check_target ;
+    %delay 1000, 0;
+    %load/vec4 v000001ec0cecac90_0;
+    %load/vec4 v000001ec0cee34b0_0;
+    %cmp/e;
+    %jmp/0xz  T_0.0, 6;
+    %vpi_call 2 27 "$display", "PASS: %0s | Target = %h", v000001ec0cecbc80_0, v000001ec0cecac90_0 {0 0 0};
+    %load/vec4 v000001ec0cee2d80_0;
+    %addi 1, 0, 32;
+    %store/vec4 v000001ec0cee2d80_0, 0, 32;
+    %jmp T_0.1;
+T_0.0 ;
+    %vpi_call 2 32 "$display", "FAIL: %0s | Expected = %h | Got = %h", v000001ec0cecbc80_0, v000001ec0cee34b0_0, v000001ec0cecac90_0 {0 0 0};
+    %load/vec4 v000001ec0cecad30_0;
+    %addi 1, 0, 32;
+    %store/vec4 v000001ec0cecad30_0, 0, 32;
+T_0.1 ;
+    %end;
+S_000001ec0cf06260 .scope module, "uut" "branch_target_generator" 2 13, 3 1 0, S_000001ec0ceca120;
+ .timescale 0 0;
+    .port_info 0 /INPUT 32 "pc";
+    .port_info 1 /INPUT 32 "immediate";
+    .port_info 2 /OUTPUT 32 "branch_target";
+v000001ec0cecbd20_0 .net "branch_target", 31 0, L_000001ec0cee2ec0;  alias, 1 drivers
+v000001ec0cecab50_0 .net "immediate", 31 0, v000001ec0cee2ce0_0;  1 drivers
+v000001ec0cecabf0_0 .net "pc", 31 0, v000001ec0cee2e20_0;  1 drivers
+L_000001ec0cee2ec0 .arith/sum 32, v000001ec0cee2e20_0, v000001ec0cee2ce0_0;
+    .scope S_000001ec0ceca120;
+T_1 ;
+    %vpi_call 2 41 "$dumpfile", "branch_target_generator.vcd" {0 0 0};
+    %vpi_call 2 42 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001ec0ceca120 {0 0 0};
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001ec0cee2d80_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001ec0cecad30_0, 0, 32;
+    %vpi_call 2 47 "$display", "----------------------------------" {0 0 0};
+    %vpi_call 2 48 "$display", " BRANCH TARGET GENERATOR TEST" {0 0 0};
+    %vpi_call 2 49 "$display", "----------------------------------" {0 0 0};
+    %pushi/vec4 16, 0, 32;
+    %store/vec4 v000001ec0cee2e20_0, 0, 32;
+    %pushi/vec4 8, 0, 32;
+    %store/vec4 v000001ec0cee2ce0_0, 0, 32;
+    %pushi/vec4 24, 0, 32;
+    %store/vec4 v000001ec0cee34b0_0, 0, 32;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 5271411, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1769236854, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1696624486, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1718838644, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v000001ec0cecbc80_0, 0, 256;
+    %fork TD_branch_target_generator_tb.check_target, S_000001ec0cf0b610;
+    %join;
+    %pushi/vec4 32, 0, 32;
+    %store/vec4 v000001ec0cee2e20_0, 0, 32;
+    %pushi/vec4 4294967288, 0, 32;
+    %store/vec4 v000001ec0cee2ce0_0, 0, 32;
+    %pushi/vec4 24, 0, 32;
+    %store/vec4 v000001ec0cee34b0_0, 0, 32;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 5137767, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1635019126, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1696624486, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1718838644, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v000001ec0cecbc80_0, 0, 256;
+    %fork TD_branch_target_generator_tb.check_target, S_000001ec0cf0b610;
+    %join;
+    %pushi/vec4 256, 0, 32;
+    %store/vec4 v000001ec0cee2e20_0, 0, 32;
+    %pushi/vec4 32, 0, 32;
+    %store/vec4 v000001ec0cee2ce0_0, 0, 32;
+    %pushi/vec4 288, 0, 32;
+    %store/vec4 v000001ec0cee34b0_0, 0, 32;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 76, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1634887525, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 544239475, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1769236854, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1696624486, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1718838644, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v000001ec0cecbc80_0, 0, 256;
+    %fork TD_branch_target_generator_tb.check_target, S_000001ec0cf0b610;
+    %join;
+    %pushi/vec4 256, 0, 32;
+    %store/vec4 v000001ec0cee2e20_0, 0, 32;
+    %pushi/vec4 4294967264, 0, 32;
+    %store/vec4 v000001ec0cee2ce0_0, 0, 32;
+    %pushi/vec4 224, 0, 32;
+    %store/vec4 v000001ec0cee34b0_0, 0, 32;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 76, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1634887525, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 544105831, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1635019126, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1696624486, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1718838644, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v000001ec0cecbc80_0, 0, 256;
+    %fork TD_branch_target_generator_tb.check_target, S_000001ec0cf0b610;
+    %join;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001ec0cee2e20_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001ec0cee2ce0_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001ec0cee34b0_0, 0, 32;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1516597871, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 543253604, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1919251315, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v000001ec0cecbc80_0, 0, 256;
+    %fork TD_branch_target_generator_tb.check_target, S_000001ec0cf0b610;
+    %join;
+    %pushi/vec4 4294967292, 0, 32;
+    %store/vec4 v000001ec0cee2e20_0, 0, 32;
+    %pushi/vec4 4, 0, 32;
+    %store/vec4 v000001ec0cee2ce0_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001ec0cee34b0_0, 0, 32;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 3355181, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1651078176, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1633969266, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1702064928, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1870030194, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1718382455, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v000001ec0cecbc80_0, 0, 256;
+    %fork TD_branch_target_generator_tb.check_target, S_000001ec0cf0b610;
+    %join;
+    %pushi/vec4 2147483648, 0, 32;
+    %store/vec4 v000001ec0cee2e20_0, 0, 32;
+    %pushi/vec4 16, 0, 32;
+    %store/vec4 v000001ec0cee2ce0_0, 0, 32;
+    %pushi/vec4 2147483664, 0, 32;
+    %store/vec4 v000001ec0cee34b0_0, 0, 32;
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 0, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1214867304, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 543253604, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %pushi/vec4 1919251315, 0, 32; draw_string_vec4
+    %concat/vec4; draw_string_vec4
+    %store/vec4 v000001ec0cecbc80_0, 0, 256;
+    %fork TD_branch_target_generator_tb.check_target, S_000001ec0cf0b610;
+    %join;
+    %vpi_call 2 87 "$display", "----------------------------------" {0 0 0};
+    %load/vec4 v000001ec0cee2d80_0;
+    %load/vec4 v000001ec0cecad30_0;
+    %add;
+    %vpi_call 2 88 "$display", "TOTAL TESTS : %0d", S<0,vec4,s32> {1 0 0};
+    %vpi_call 2 90 "$display", "PASSED      : %0d", v000001ec0cee2d80_0 {0 0 0};
+    %vpi_call 2 91 "$display", "FAILED      : %0d", v000001ec0cecad30_0 {0 0 0};
+    %vpi_call 2 92 "$display", "----------------------------------" {0 0 0};
+    %load/vec4 v000001ec0cecad30_0;
+    %cmpi/e 0, 0, 32;
+    %jmp/0xz  T_1.0, 4;
+    %vpi_call 2 95 "$display", "ALL TESTS PASSED!" {0 0 0};
+    %jmp T_1.1;
+T_1.0 ;
+    %vpi_call 2 97 "$display", "SOME TESTS FAILED!" {0 0 0};
+T_1.1 ;
+    %vpi_call 2 99 "$finish" {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "branch_target_generator_tb.v";
+    "branch_target_generator.v";

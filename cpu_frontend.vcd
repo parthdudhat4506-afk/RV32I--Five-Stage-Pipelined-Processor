@@ -1,0 +1,349 @@
+$date
+	Fri Dec 18 11:40:36 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module cpu_frontend_tb $end
+$var wire 5 ! rs2 [4:0] $end
+$var wire 5 " rs1 [4:0] $end
+$var wire 32 # read_data2 [31:0] $end
+$var wire 32 $ read_data1 [31:0] $end
+$var wire 5 % rd [4:0] $end
+$var wire 32 & pc_plus4 [31:0] $end
+$var wire 32 ' pc [31:0] $end
+$var wire 7 ( opcode [6:0] $end
+$var wire 1 ) is_U_type $end
+$var wire 1 * is_S_type $end
+$var wire 1 + is_R_type $end
+$var wire 1 , is_J_type $end
+$var wire 1 - is_I_type $end
+$var wire 1 . is_B_type $end
+$var wire 32 / instruction [31:0] $end
+$var wire 7 0 funct7 [6:0] $end
+$var wire 3 1 funct3 [2:0] $end
+$var reg 1 2 clk $end
+$var reg 32 3 next_pc [31:0] $end
+$var reg 1 4 pc_write $end
+$var reg 1 5 reg_write $end
+$var reg 1 6 reset $end
+$var reg 32 7 write_data [31:0] $end
+$var reg 5 8 write_reg [4:0] $end
+$var integer 32 9 fail_count [31:0] $end
+$var integer 32 : pass_count [31:0] $end
+$scope module uut $end
+$var wire 1 2 clk $end
+$var wire 32 ; next_pc [31:0] $end
+$var wire 1 4 pc_write $end
+$var wire 1 5 reg_write $end
+$var wire 1 6 reset $end
+$var wire 32 < write_data [31:0] $end
+$var wire 5 = write_reg [4:0] $end
+$var wire 5 > rs2 [4:0] $end
+$var wire 5 ? rs1 [4:0] $end
+$var wire 32 @ read_data2 [31:0] $end
+$var wire 32 A read_data1 [31:0] $end
+$var wire 5 B rd [4:0] $end
+$var wire 32 C pc_plus4 [31:0] $end
+$var wire 32 D pc [31:0] $end
+$var wire 7 E opcode [6:0] $end
+$var wire 1 ) is_U_type $end
+$var wire 1 * is_S_type $end
+$var wire 1 + is_R_type $end
+$var wire 1 , is_J_type $end
+$var wire 1 - is_I_type $end
+$var wire 1 . is_B_type $end
+$var wire 32 F instruction [31:0] $end
+$var wire 7 G funct7 [6:0] $end
+$var wire 3 H funct3 [2:0] $end
+$scope module DECODER $end
+$var wire 1 - is_I_type $end
+$var wire 1 ) is_U_type $end
+$var wire 5 I rs2 [4:0] $end
+$var wire 5 J rs1 [4:0] $end
+$var wire 5 K rd [4:0] $end
+$var wire 7 L opcode [6:0] $end
+$var wire 1 * is_S_type $end
+$var wire 1 + is_R_type $end
+$var wire 1 , is_J_type $end
+$var wire 1 . is_B_type $end
+$var wire 32 M instruction [31:0] $end
+$var wire 7 N funct7 [6:0] $end
+$var wire 3 O funct3 [2:0] $end
+$upscope $end
+$scope module IMEM $end
+$var wire 32 P instruction [31:0] $end
+$var wire 32 Q address [31:0] $end
+$var integer 32 R i [31:0] $end
+$upscope $end
+$scope module PC $end
+$var wire 1 2 clk $end
+$var wire 32 S next_pc [31:0] $end
+$var wire 1 4 pc_write $end
+$var wire 1 6 reset $end
+$var reg 32 T pc [31:0] $end
+$upscope $end
+$scope module RF $end
+$var wire 1 2 clk $end
+$var wire 5 U read_reg1 [4:0] $end
+$var wire 5 V read_reg2 [4:0] $end
+$var wire 1 5 reg_write $end
+$var wire 1 6 reset $end
+$var wire 32 W write_data [31:0] $end
+$var wire 5 X write_reg [4:0] $end
+$var wire 32 Y read_data2 [31:0] $end
+$var wire 32 Z read_data1 [31:0] $end
+$var integer 32 [ i [31:0] $end
+$upscope $end
+$upscope $end
+$scope task check_value $end
+$var reg 32 \ actual [31:0] $end
+$var reg 32 ] expected [31:0] $end
+$var reg 256 ^ test_name [255:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx ^
+bx ]
+bx \
+bx [
+bx Z
+bx Y
+b0 X
+b0 W
+bx V
+bx U
+bx T
+b0 S
+b100000000 R
+bx Q
+bx P
+bx O
+bx N
+bx M
+bx L
+bx K
+bx J
+bx I
+bx H
+bx G
+bx F
+bx E
+bx D
+bx C
+bx B
+bx A
+bx @
+bx ?
+bx >
+b0 =
+b0 <
+b0 ;
+b0 :
+b0 9
+b0 8
+b0 7
+06
+05
+04
+b0 3
+02
+bx 1
+bx 0
+bx /
+x.
+x-
+x,
+x+
+x*
+x)
+bx (
+bx '
+bx &
+bx %
+bx $
+bx #
+bx "
+bx !
+$end
+#2000
+0-
+b0 #
+b0 @
+b0 Y
+b0 $
+b0 A
+b0 Z
+0)
+b0 0
+b0 G
+b0 N
+b10 !
+b10 >
+b10 I
+b10 V
+b1 "
+b1 ?
+b1 J
+b1 U
+b0 1
+b0 H
+b0 O
+b11 %
+b11 B
+b11 K
+1+
+0*
+0.
+0,
+b110011 (
+b110011 E
+b110011 L
+b1000001000000110110011 /
+b1000001000000110110011 F
+b1000001000000110110011 M
+b1000001000000110110011 P
+b100 &
+b100 C
+b0 '
+b0 D
+b0 Q
+b0 T
+b100000 [
+16
+#3000
+b1 :
+b101000001000011001000000111001001100101011100110110010101110100 ^
+b0 ]
+b0 \
+#5000
+b100000 [
+12
+#10000
+b1010 7
+b1010 <
+b1010 W
+b1 8
+b1 =
+b1 X
+15
+06
+02
+#15000
+b1010 $
+b1010 A
+b1010 Z
+12
+#20000
+b10100 7
+b10100 <
+b10100 W
+b10 8
+b10 =
+b10 X
+02
+#25000
+b10100 #
+b10100 @
+b10100 Y
+12
+#26000
+05
+#27000
+b1001 :
+b1000011011000010110110001100011011101010110110001100001011101000110010100100000010100000100001100100000011100000110110001110101011100110010000000110100 ^
+b100 ]
+b100 \
+#30000
+b100 3
+b100 ;
+b100 S
+14
+02
+#35000
+b100000 0
+b100000 G
+b100000 N
+b100 %
+b100 B
+b100 K
+b1000000001000001000001000110011 /
+b1000000001000001000001000110011 F
+b1000000001000001000001000110011 M
+b1000000001000001000001000110011 P
+b1000 &
+b1000 C
+b100 '
+b100 D
+b100 Q
+b100 T
+12
+#36000
+b100 ]
+b100 \
+b1100 :
+b1000100011001010110001101101111011001000110010100100000010100110101010101000010001000000110010001100101011100110111010001101001011011100110000101110100011010010110111101101110 ^
+#40000
+b100000 3
+b100000 ;
+b100000 S
+04
+02
+#45000
+12
+#46000
+b1101 :
+b101000001000011001000000110100001101111011011000110010000100000011000110110111101101110011001000110100101110100011010010110111101101110 ^
+#50000
+14
+02
+#55000
+b0 #
+b0 @
+b0 Y
+b0 $
+b0 A
+b0 Z
+b0 0
+b0 G
+b0 N
+b1000 !
+b1000 >
+b1000 I
+b1000 V
+b0 "
+b0 ?
+b0 J
+b0 U
+b1 %
+b1 B
+b1 K
+0+
+1,
+b1101111 (
+b1101111 E
+b1101111 L
+b100000000000000011101111 /
+b100000000000000011101111 F
+b100000000000000011101111 M
+b100000000000000011101111 P
+b100100 &
+b100100 C
+b100000 '
+b100000 D
+b100000 Q
+b100000 T
+12
+#56000
+b10000 :
+b1000100011001010111010001100101011000110111010000100000010010100010110101110100011110010111000001100101001000000110100101101110011100110111010001110010011101010110001101110100011010010110111101101110 ^
+b1 ]
+b1 \
