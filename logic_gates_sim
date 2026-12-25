@@ -1,0 +1,127 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_000001950164e150 .scope module, "logic_gates_tb" "logic_gates_tb" 2 3;
+ .timescale -9 -12;
+v00000195015bcf10_0 .var "A", 0 0;
+v00000195015bd370_0 .var "B", 0 0;
+v00000195015bc8d0_0 .net "and_y", 0 0, L_000001950155a7b0;  1 drivers
+v00000195015bd550_0 .net "nand_y", 0 0, L_0000019501564b30;  1 drivers
+v00000195015bca10_0 .net "nor_y", 0 0, L_0000019501564970;  1 drivers
+v00000195015bcab0_0 .net "not_y", 0 0, L_0000019501564740;  1 drivers
+v00000195015bcb50_0 .net "or_y", 0 0, L_0000019501565c40;  1 drivers
+v00000195015bd050_0 .net "xnor_y", 0 0, L_0000019501564820;  1 drivers
+v00000195015bd0f0_0 .net "xor_y", 0 0, L_0000019501564a50;  1 drivers
+S_000001950164e2e0 .scope module, "G1" "and_gate" 2 13, 3 1 0, S_000001950164e150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Y";
+L_000001950155a7b0 .functor AND 1, v00000195015bcf10_0, v00000195015bd370_0, C4<1>, C4<1>;
+v0000019501533580_0 .net "A", 0 0, v00000195015bcf10_0;  1 drivers
+v00000195015337a0_0 .net "B", 0 0, v00000195015bd370_0;  1 drivers
+v000001950164e470_0 .net "Y", 0 0, L_000001950155a7b0;  alias, 1 drivers
+S_0000019501566240 .scope module, "G2" "or_gate" 2 15, 4 1 0, S_000001950164e150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Y";
+L_0000019501565c40 .functor OR 1, v00000195015bcf10_0, v00000195015bd370_0, C4<0>, C4<0>;
+v000001950164e510_0 .net "A", 0 0, v00000195015bcf10_0;  alias, 1 drivers
+v00000195015663d0_0 .net "B", 0 0, v00000195015bd370_0;  alias, 1 drivers
+v0000019501566470_0 .net "Y", 0 0, L_0000019501565c40;  alias, 1 drivers
+S_0000019501566510 .scope module, "G3" "not_gate" 2 17, 5 1 0, S_000001950164e150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /OUTPUT 1 "Y";
+L_0000019501564740 .functor NOT 1, v00000195015bcf10_0, C4<0>, C4<0>, C4<0>;
+v000001950164d980_0 .net "A", 0 0, v00000195015bcf10_0;  alias, 1 drivers
+v00000195015bcdd0_0 .net "Y", 0 0, L_0000019501564740;  alias, 1 drivers
+S_000001950164da20 .scope module, "G4" "nand_gate" 2 19, 6 1 0, S_000001950164e150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Y";
+L_0000019501564ac0 .functor AND 1, v00000195015bcf10_0, v00000195015bd370_0, C4<1>, C4<1>;
+L_0000019501564b30 .functor NOT 1, L_0000019501564ac0, C4<0>, C4<0>, C4<0>;
+v00000195015bcd30_0 .net "A", 0 0, v00000195015bcf10_0;  alias, 1 drivers
+v00000195015bd190_0 .net "B", 0 0, v00000195015bd370_0;  alias, 1 drivers
+v00000195015bd2d0_0 .net "Y", 0 0, L_0000019501564b30;  alias, 1 drivers
+v00000195015bc970_0 .net *"_ivl_0", 0 0, L_0000019501564ac0;  1 drivers
+S_000001950164dbb0 .scope module, "G5" "nor_gate" 2 21, 7 1 0, S_000001950164e150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Y";
+L_00000195015644a0 .functor OR 1, v00000195015bcf10_0, v00000195015bd370_0, C4<0>, C4<0>;
+L_0000019501564970 .functor NOT 1, L_00000195015644a0, C4<0>, C4<0>, C4<0>;
+v00000195015bd230_0 .net "A", 0 0, v00000195015bcf10_0;  alias, 1 drivers
+v00000195015bd7d0_0 .net "B", 0 0, v00000195015bd370_0;  alias, 1 drivers
+v00000195015bd690_0 .net "Y", 0 0, L_0000019501564970;  alias, 1 drivers
+v00000195015bd730_0 .net *"_ivl_0", 0 0, L_00000195015644a0;  1 drivers
+S_0000019501566ab0 .scope module, "G6" "xor_gate" 2 23, 8 1 0, S_000001950164e150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Y";
+L_0000019501564a50 .functor XOR 1, v00000195015bcf10_0, v00000195015bd370_0, C4<0>, C4<0>;
+v00000195015bd4b0_0 .net "A", 0 0, v00000195015bcf10_0;  alias, 1 drivers
+v00000195015bd5f0_0 .net "B", 0 0, v00000195015bd370_0;  alias, 1 drivers
+v00000195015bcbf0_0 .net "Y", 0 0, L_0000019501564a50;  alias, 1 drivers
+S_0000019501566c40 .scope module, "G7" "xnor_gate" 2 25, 9 1 0, S_000001950164e150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Y";
+L_0000019501564430 .functor XOR 1, v00000195015bcf10_0, v00000195015bd370_0, C4<0>, C4<0>;
+L_0000019501564820 .functor NOT 1, L_0000019501564430, C4<0>, C4<0>, C4<0>;
+v00000195015bd410_0 .net "A", 0 0, v00000195015bcf10_0;  alias, 1 drivers
+v00000195015bce70_0 .net "B", 0 0, v00000195015bd370_0;  alias, 1 drivers
+v00000195015bcc90_0 .net "Y", 0 0, L_0000019501564820;  alias, 1 drivers
+v00000195015bcfb0_0 .net *"_ivl_0", 0 0, L_0000019501564430;  1 drivers
+    .scope S_000001950164e150;
+T_0 ;
+    %vpi_call 2 29 "$dumpfile", "logic_gates.vcd" {0 0 0};
+    %vpi_call 2 30 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001950164e150 {0 0 0};
+    %vpi_call 2 32 "$monitor", "Time=%0t A=%b B=%b AND=%b OR=%b NOT=%b NAND=%b NOR=%b XOR=%b XNOR=%b", $time, v00000195015bcf10_0, v00000195015bd370_0, v00000195015bc8d0_0, v00000195015bcb50_0, v00000195015bcab0_0, v00000195015bd550_0, v00000195015bca10_0, v00000195015bd0f0_0, v00000195015bd050_0 {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v00000195015bcf10_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v00000195015bd370_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v00000195015bcf10_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v00000195015bd370_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v00000195015bcf10_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v00000195015bd370_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v00000195015bcf10_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v00000195015bd370_0, 0, 1;
+    %delay 10000, 0;
+    %vpi_call 2 48 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 10;
+    "N/A";
+    "<interactive>";
+    "logic_gate_tb.v";
+    "and_gate.v";
+    "or_gate.v";
+    "not_gate.v";
+    "nand_gate.v";
+    "nor_gate.v";
+    "xor_gate.v";
+    "xnor_gate.v";

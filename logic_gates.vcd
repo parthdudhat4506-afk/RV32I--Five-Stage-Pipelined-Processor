@@ -1,0 +1,87 @@
+$date
+	Wed Dec 16 09:39:51 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module logic_gates_tb $end
+$var wire 1 ! xor_y $end
+$var wire 1 " xnor_y $end
+$var wire 1 # or_y $end
+$var wire 1 $ not_y $end
+$var wire 1 % nor_y $end
+$var wire 1 & nand_y $end
+$var wire 1 ' and_y $end
+$var reg 1 ( A $end
+$var reg 1 ) B $end
+$scope module G1 $end
+$var wire 1 ( A $end
+$var wire 1 ) B $end
+$var wire 1 ' Y $end
+$upscope $end
+$scope module G2 $end
+$var wire 1 ( A $end
+$var wire 1 ) B $end
+$var wire 1 # Y $end
+$upscope $end
+$scope module G3 $end
+$var wire 1 ( A $end
+$var wire 1 $ Y $end
+$upscope $end
+$scope module G4 $end
+$var wire 1 ( A $end
+$var wire 1 ) B $end
+$var wire 1 & Y $end
+$upscope $end
+$scope module G5 $end
+$var wire 1 ( A $end
+$var wire 1 ) B $end
+$var wire 1 % Y $end
+$upscope $end
+$scope module G6 $end
+$var wire 1 ( A $end
+$var wire 1 ) B $end
+$var wire 1 ! Y $end
+$upscope $end
+$scope module G7 $end
+$var wire 1 ( A $end
+$var wire 1 ) B $end
+$var wire 1 " Y $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0)
+0(
+0'
+1&
+1%
+1$
+0#
+1"
+0!
+$end
+#10000
+0%
+0"
+1#
+1!
+1)
+#20000
+0$
+0)
+1(
+#30000
+0&
+1"
+1'
+0!
+1)
+#40000
